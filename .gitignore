@@ -8,6 +8,7 @@ __pycache__/
 db.sqlite3
 staticfiles/
 media/
+backend/backups/
 
 # Environment & Secrets
 .env
@@ -32,3 +33,4 @@ test-results/
 .puku-cli/
 .DS_Store
 Thumbs.db
+
