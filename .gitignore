@@ -1,0 +1,34 @@
+# Python / Django
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+db.sqlite3
+staticfiles/
+media/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.production.example
+backend/.env
+backend/.env.*
+
+# Node / Vite / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Testing & Tooling
+.coverage
+htmlcov/
+.pytest_cache/
+playwright-report/
+test-results/
+.puku-cli/
+.DS_Store
+Thumbs.db

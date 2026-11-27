@@ -1,0 +1,2 @@
+# Sales app initialization
+

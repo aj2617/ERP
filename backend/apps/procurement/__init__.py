@@ -1,0 +1,2 @@
+# Procurement app initialization
+

@@ -1,0 +1,850 @@
+[
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "Admin",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 2,
+  "fields": {
+    "name": "Manager",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 3,
+  "fields": {
+    "name": "Inventory Staff",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 4,
+  "fields": {
+    "name": "Purchase Staff",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 5,
+  "fields": {
+    "name": "Production Staff",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 6,
+  "fields": {
+    "name": "Sales Staff",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$6mQfwh4q1uWheNPBC7aVHm$NmjzWPAb0eYUb64IrcxAcDWiex6QovOwoi+6zs3ONCg=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "Admin",
+    "last_name": "User",
+    "email": "admin@furnimfg.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-13T03:01:53.330Z",
+    "groups": [
+      1
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$bmJMlg8wOwPazriTRRcn78$q3NBmuxhvfFP3t1KZk/Eb4xn0y0xk5u4ZQFxFG6VgRQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "manager_john",
+    "first_name": "John",
+    "last_name": "Carter",
+    "email": "john.mgr@furnimfg.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-13T03:01:54.304Z",
+    "groups": [
+      2
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$JLEJ2Qep71aiES17rejDpx$/N980qCcVBW60l69wX1Nu92DivcZ0rhWMlywviwHrNk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "inv_sarah",
+    "first_name": "Sarah",
+    "last_name": "Connor",
+    "email": "sarah.inv@furnimfg.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-13T03:01:55.276Z",
+    "groups": [
+      3
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$KjU6iN50p1CE581BTDajpK$a8SBSYCW1oQ0lE+AF7Y5TkMKPIXQi9KEqVBFaXR8aLs=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "pur_mike",
+    "first_name": "Mike",
+    "last_name": "Ross",
+    "email": "mike.pur@furnimfg.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-13T03:01:56.334Z",
+    "groups": [
+      4
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$6YiEWowEMQMagkGzvJZrTA$SIJEj770qYATXzfAr/pOuGc+chyZwXSnvuc22dSZCfc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "prod_david",
+    "first_name": "David",
+    "last_name": "Miller",
+    "email": "david.prod@furnimfg.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-13T03:01:57.307Z",
+    "groups": [
+      5
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$9GaAQFXZ2PqPYIdiKSNoQ9$0sKPBPXvGhVouq8V/KPuyr04MFqRXWCenHiM+VEkrgA=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "sales_emily",
+    "first_name": "Emily",
+    "last_name": "Stone",
+    "email": "emily.sales@furnimfg.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-13T03:01:58.336Z",
+    "groups": [
+      6
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.employee",
+  "pk": 1,
+  "fields": {
+    "user": 1,
+    "phone": "+1-555-0100",
+    "department": "Executive Office",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:54.303Z",
+    "updated_at": "2026-11-13T03:01:54.303Z"
+  }
+},
+{
+  "model": "accounts.employee",
+  "pk": 2,
+  "fields": {
+    "user": 2,
+    "phone": "+1-555-0101",
+    "department": "Plant Operations",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:55.274Z",
+    "updated_at": "2026-11-13T03:01:55.274Z"
+  }
+},
+{
+  "model": "accounts.employee",
+  "pk": 3,
+  "fields": {
+    "user": 3,
+    "phone": "+1-555-0102",
+    "department": "Warehouse & Logistics",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:56.333Z",
+    "updated_at": "2026-11-13T03:01:56.333Z"
+  }
+},
+{
+  "model": "accounts.employee",
+  "pk": 4,
+  "fields": {
+    "user": 4,
+    "phone": "+1-555-0103",
+    "department": "Procurement & Supply Chain",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:57.306Z",
+    "updated_at": "2026-11-13T03:01:57.306Z"
+  }
+},
+{
+  "model": "accounts.employee",
+  "pk": 5,
+  "fields": {
+    "user": 5,
+    "phone": "+1-555-0104",
+    "department": "Assembly Floor",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:58.334Z",
+    "updated_at": "2026-11-13T03:01:58.334Z"
+  }
+},
+{
+  "model": "accounts.employee",
+  "pk": 6,
+  "fields": {
+    "user": 6,
+    "phone": "+1-555-0105",
+    "department": "Corporate Sales",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.445Z",
+    "updated_at": "2026-11-13T03:01:59.445Z"
+  }
+},
+{
+  "model": "inventory.category",
+  "pk": 1,
+  "fields": {
+    "name": "Timber & Lumber",
+    "code": "TIMBER",
+    "description": "Solid hardwood and processed timber planks",
+    "created_at": "2026-11-13T03:01:59.451Z",
+    "updated_at": "2026-11-13T03:01:59.451Z"
+  }
+},
+{
+  "model": "inventory.category",
+  "pk": 2,
+  "fields": {
+    "name": "Hardware & Fasteners",
+    "code": "HARDWARE",
+    "description": "Steel screws, brackets, hinges and metal components",
+    "created_at": "2026-11-13T03:01:59.452Z",
+    "updated_at": "2026-11-13T03:01:59.452Z"
+  }
+},
+{
+  "model": "inventory.category",
+  "pk": 3,
+  "fields": {
+    "name": "Paints & Varnishes",
+    "code": "FINISHING",
+    "description": "Polyurethane coatings, stains, wood primers and adhesives",
+    "created_at": "2026-11-13T03:01:59.453Z",
+    "updated_at": "2026-11-13T03:01:59.453Z"
+  }
+},
+{
+  "model": "inventory.category",
+  "pk": 4,
+  "fields": {
+    "name": "Finished Furniture",
+    "code": "FURNITURE",
+    "description": "Commercial and domestic finished furniture pieces",
+    "created_at": "2026-11-13T03:01:59.453Z",
+    "updated_at": "2026-11-13T03:01:59.454Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 1,
+  "fields": {
+    "sku": "WD-OAK-001",
+    "name": "Premium Solid Oak Timber (1x6 in)",
+    "category": 1,
+    "type": "RAW_MATERIAL",
+    "unit_of_measure": "SQFT",
+    "minimum_stock_level": "200.0000",
+    "reorder_quantity": "500.0000",
+    "unit_cost": "12.50",
+    "unit_price": "0.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.455Z",
+    "updated_at": "2026-11-13T03:01:59.455Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 2,
+  "fields": {
+    "sku": "WD-PIN-001",
+    "name": "Treated Pine Wood Planks (2x4 in)",
+    "category": 1,
+    "type": "RAW_MATERIAL",
+    "unit_of_measure": "SQFT",
+    "minimum_stock_level": "300.0000",
+    "reorder_quantity": "600.0000",
+    "unit_cost": "6.20",
+    "unit_price": "0.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.456Z",
+    "updated_at": "2026-11-13T03:01:59.456Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 3,
+  "fields": {
+    "sku": "HDW-SCR-001",
+    "name": "Heavy Duty Steel Wood Screws 2.5\"",
+    "category": 2,
+    "type": "RAW_MATERIAL",
+    "unit_of_measure": "PCS",
+    "minimum_stock_level": "1000.0000",
+    "reorder_quantity": "5000.0000",
+    "unit_cost": "0.15",
+    "unit_price": "0.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.457Z",
+    "updated_at": "2026-11-13T03:01:59.457Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 4,
+  "fields": {
+    "sku": "CHM-VAR-001",
+    "name": "Clear Polyurethane Satin Varnish",
+    "category": 3,
+    "type": "RAW_MATERIAL",
+    "unit_of_measure": "LITER",
+    "minimum_stock_level": "50.0000",
+    "reorder_quantity": "100.0000",
+    "unit_cost": "18.00",
+    "unit_price": "0.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.458Z",
+    "updated_at": "2026-11-13T03:01:59.458Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 5,
+  "fields": {
+    "sku": "CHM-GLU-001",
+    "name": "Industrial Waterproof Wood Adhesive",
+    "category": 3,
+    "type": "RAW_MATERIAL",
+    "unit_of_measure": "LITER",
+    "minimum_stock_level": "30.0000",
+    "reorder_quantity": "80.0000",
+    "unit_cost": "14.50",
+    "unit_price": "0.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.460Z",
+    "updated_at": "2026-11-13T03:01:59.460Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 6,
+  "fields": {
+    "sku": "FURN-DT-OAK",
+    "name": "Solid Oak 6-Seater Dining Table",
+    "category": 4,
+    "type": "FINISHED_GOOD",
+    "unit_of_measure": "PCS",
+    "minimum_stock_level": "5.0000",
+    "reorder_quantity": "10.0000",
+    "unit_cost": "420.00",
+    "unit_price": "850.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.463Z",
+    "updated_at": "2026-11-13T03:01:59.463Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 7,
+  "fields": {
+    "sku": "FURN-CH-OAK",
+    "name": "Ergonomic Oak Dining Chair",
+    "category": 4,
+    "type": "FINISHED_GOOD",
+    "unit_of_measure": "PCS",
+    "minimum_stock_level": "20.0000",
+    "reorder_quantity": "40.0000",
+    "unit_cost": "75.00",
+    "unit_price": "180.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.465Z",
+    "updated_at": "2026-11-13T03:01:59.465Z"
+  }
+},
+{
+  "model": "inventory.product",
+  "pk": 8,
+  "fields": {
+    "sku": "FURN-DK-PIN",
+    "name": "Minimalist Scandinavian Pine Study Desk",
+    "category": 4,
+    "type": "FINISHED_GOOD",
+    "unit_of_measure": "PCS",
+    "minimum_stock_level": "8.0000",
+    "reorder_quantity": "15.0000",
+    "unit_cost": "140.00",
+    "unit_price": "320.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.466Z",
+    "updated_at": "2026-11-13T03:01:59.466Z"
+  }
+},
+{
+  "model": "inventory.warehouse",
+  "pk": 1,
+  "fields": {
+    "code": "WH-RAW-01",
+    "name": "North Timber & Raw Materials Yard",
+    "location": "Building A, Industrial Zone 4",
+    "warehouse_type": "RAW_MATERIALS",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.449Z",
+    "updated_at": "2026-11-13T03:01:59.449Z"
+  }
+},
+{
+  "model": "inventory.warehouse",
+  "pk": 2,
+  "fields": {
+    "code": "WH-FIN-01",
+    "name": "Central Finished Furniture Depot",
+    "location": "Building C, Industrial Zone 4",
+    "warehouse_type": "FINISHED_GOODS",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.450Z",
+    "updated_at": "2026-11-13T03:01:59.450Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "warehouse": 1,
+    "quantity_on_hand": "1200.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.467Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "warehouse": 1,
+    "quantity_on_hand": "2500.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.470Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 3,
+  "fields": {
+    "product": 3,
+    "warehouse": 1,
+    "quantity_on_hand": "15000.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.471Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 4,
+  "fields": {
+    "product": 4,
+    "warehouse": 1,
+    "quantity_on_hand": "350.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.472Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 5,
+  "fields": {
+    "product": 5,
+    "warehouse": 1,
+    "quantity_on_hand": "180.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.473Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 6,
+  "fields": {
+    "product": 6,
+    "warehouse": 2,
+    "quantity_on_hand": "12.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.474Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 7,
+  "fields": {
+    "product": 7,
+    "warehouse": 2,
+    "quantity_on_hand": "48.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.476Z"
+  }
+},
+{
+  "model": "inventory.stock",
+  "pk": 8,
+  "fields": {
+    "product": 8,
+    "warehouse": 2,
+    "quantity_on_hand": "20.0000",
+    "quantity_reserved": "0.0000",
+    "updated_at": "2026-11-13T03:01:59.478Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 1,
+  "fields": {
+    "transaction_reference": "INIT-WD-OAK-001-WH-RAW-01",
+    "product": 1,
+    "warehouse": 1,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "1200.0000",
+    "direction": "IN",
+    "balance_after": "1200.0000",
+    "unit_cost": "12.50",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.468Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 2,
+  "fields": {
+    "transaction_reference": "INIT-WD-PIN-001-WH-RAW-01",
+    "product": 2,
+    "warehouse": 1,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "2500.0000",
+    "direction": "IN",
+    "balance_after": "2500.0000",
+    "unit_cost": "6.20",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.470Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 3,
+  "fields": {
+    "transaction_reference": "INIT-HDW-SCR-001-WH-RAW-01",
+    "product": 3,
+    "warehouse": 1,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "15000.0000",
+    "direction": "IN",
+    "balance_after": "15000.0000",
+    "unit_cost": "0.15",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.471Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 4,
+  "fields": {
+    "transaction_reference": "INIT-CHM-VAR-001-WH-RAW-01",
+    "product": 4,
+    "warehouse": 1,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "350.0000",
+    "direction": "IN",
+    "balance_after": "350.0000",
+    "unit_cost": "18.00",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.472Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 5,
+  "fields": {
+    "transaction_reference": "INIT-CHM-GLU-001-WH-RAW-01",
+    "product": 5,
+    "warehouse": 1,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "180.0000",
+    "direction": "IN",
+    "balance_after": "180.0000",
+    "unit_cost": "14.50",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.474Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 6,
+  "fields": {
+    "transaction_reference": "INIT-FURN-DT-OAK-WH-FIN-01",
+    "product": 6,
+    "warehouse": 2,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "12.0000",
+    "direction": "IN",
+    "balance_after": "12.0000",
+    "unit_cost": "420.00",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.475Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 7,
+  "fields": {
+    "transaction_reference": "INIT-FURN-CH-OAK-WH-FIN-01",
+    "product": 7,
+    "warehouse": 2,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "48.0000",
+    "direction": "IN",
+    "balance_after": "48.0000",
+    "unit_cost": "75.00",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.477Z"
+  }
+},
+{
+  "model": "inventory.stocktransaction",
+  "pk": 8,
+  "fields": {
+    "transaction_reference": "INIT-FURN-DK-PIN-WH-FIN-01",
+    "product": 8,
+    "warehouse": 2,
+    "transaction_type": "ADJUSTMENT_IN",
+    "quantity": "20.0000",
+    "direction": "IN",
+    "balance_after": "20.0000",
+    "unit_cost": "140.00",
+    "reference_document_type": "SYSTEM_INIT",
+    "reference_document_id": "INITIAL_LOAD",
+    "created_by": 1,
+    "created_at": "2026-11-13T03:01:59.479Z"
+  }
+},
+{
+  "model": "procurement.supplier",
+  "pk": 1,
+  "fields": {
+    "code": "SUP-TIMBER-01",
+    "name": "Northern Forestry & Hardwoods Ltd.",
+    "contact_person": "Robert Vance",
+    "email": "orders@northernforestry.com",
+    "phone": "+1-555-0201",
+    "address": "400 Timber Ridge Road, Oregon",
+    "tax_id": null,
+    "payment_terms_days": 30,
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.488Z",
+    "updated_at": "2026-11-13T03:01:59.488Z"
+  }
+},
+{
+  "model": "procurement.supplier",
+  "pk": 2,
+  "fields": {
+    "code": "SUP-HDW-01",
+    "name": "Apex Precision Fasteners Corp.",
+    "contact_person": "Linda Martinez",
+    "email": "sales@apexfasteners.com",
+    "phone": "+1-555-0202",
+    "address": "720 Industrial Blvd, Ohio",
+    "tax_id": null,
+    "payment_terms_days": 45,
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.489Z",
+    "updated_at": "2026-11-13T03:01:59.489Z"
+  }
+},
+{
+  "model": "production.billofmaterial",
+  "pk": 1,
+  "fields": {
+    "product": 6,
+    "bom_code": "BOM-OAK-DT-01",
+    "version": "v1.0",
+    "is_active": true,
+    "notes": "Standard 6-seater solid oak table with polyurethane finish",
+    "created_by": 2,
+    "created_at": "2026-11-13T03:01:59.480Z",
+    "updated_at": "2026-11-13T03:01:59.480Z"
+  }
+},
+{
+  "model": "production.billofmaterial",
+  "pk": 2,
+  "fields": {
+    "product": 7,
+    "bom_code": "BOM-OAK-CH-01",
+    "version": "v1.0",
+    "is_active": true,
+    "notes": "Reinforced oak dining chair with curved backrest",
+    "created_by": 2,
+    "created_at": "2026-11-13T03:01:59.484Z",
+    "updated_at": "2026-11-13T03:01:59.484Z"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 1,
+  "fields": {
+    "bom": 1,
+    "raw_material": 1,
+    "quantity_required": "35.0000",
+    "scrap_percentage": "5.00"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 2,
+  "fields": {
+    "bom": 1,
+    "raw_material": 3,
+    "quantity_required": "24.0000",
+    "scrap_percentage": "0.00"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 3,
+  "fields": {
+    "bom": 1,
+    "raw_material": 4,
+    "quantity_required": "1.5000",
+    "scrap_percentage": "2.00"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 4,
+  "fields": {
+    "bom": 1,
+    "raw_material": 5,
+    "quantity_required": "0.5000",
+    "scrap_percentage": "0.00"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 5,
+  "fields": {
+    "bom": 2,
+    "raw_material": 1,
+    "quantity_required": "8.5000",
+    "scrap_percentage": "4.00"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 6,
+  "fields": {
+    "bom": 2,
+    "raw_material": 3,
+    "quantity_required": "12.0000",
+    "scrap_percentage": "0.00"
+  }
+},
+{
+  "model": "production.bomitem",
+  "pk": 7,
+  "fields": {
+    "bom": 2,
+    "raw_material": 4,
+    "quantity_required": "0.4000",
+    "scrap_percentage": "2.00"
+  }
+},
+{
+  "model": "sales.customer",
+  "pk": 1,
+  "fields": {
+    "customer_code": "CUST-MOD-001",
+    "name": "Modern Living Interiors Retail Ltd.",
+    "contact_person": "Jennifer Hayes",
+    "email": "procurement@modernliving.com",
+    "phone": "+1-555-0301",
+    "billing_address": "850 Design Plaza, Suite 400, Chicago, IL",
+    "shipping_address": "Distribution Hub B, 1200 Logistics Pkwy, Chicago, IL",
+    "credit_limit": "50000.00",
+    "is_active": true,
+    "created_at": "2026-11-13T03:01:59.490Z",
+    "updated_at": "2026-11-13T03:01:59.490Z"
+  }
+},
+{
+  "model": "finance.expense",
+  "pk": 1,
+  "fields": {
+    "voucher_number": "EXP-202611-0001",
+    "category": "UTILITY",
+    "amount": "1450.00",
+    "expense_date": "2026-11-13",
+    "description": "Monthly manufacturing facility electricity bill for heavy machinery",
+    "recorded_by": 1,
+    "created_at": "2026-11-13T03:01:59.491Z"
+  }
+}
+]
